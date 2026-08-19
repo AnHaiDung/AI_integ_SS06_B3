@@ -1,0 +1,3 @@
+2026-08-19 14:05:22.102  INFO 12345 --- [nio-8080-exec-1] c.r.p.controller.BankingAgentController  : Executing prompt with Tool calling...
+[Core Banking] Đang xử lý giao dịch cho: ACC-123
+2026-08-19 14:05:23.450  INFO 12345 --- [nio-8080-exec-1] o.s.a.m.a.FunctionCallbackRegister      : Executed function bankTransferTool successfully.
